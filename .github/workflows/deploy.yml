@@ -26,7 +26,7 @@ jobs:
         uses: "google-github-actions/deploy-cloud-functions@v3"
         timeout-minutes: 10
         with:
-          service: "test-jorge"
+          name: "test-jorge"
           runtime: "python312"
           entry_point: "hello_http"
           region: "us-central1"
